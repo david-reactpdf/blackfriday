@@ -1,0 +1,12 @@
+{
+  "name": "React PDF Kit",
+  "url": "https://www.react-pdf-kit.dev/pricing",
+  "description": "PDF viewer component for React apps with search, highlights and programmatic control. Perpetual license",
+  "category": "developer-tools",
+  "platforms": ["web"],
+  "deal": "50% off Developer and Organization licenses and renewals",
+  "code": "BFCM2026",
+  "discount": 50,
+  "startDate": "2026-11-27",
+  "endDate": "2026-12-01"
+}
